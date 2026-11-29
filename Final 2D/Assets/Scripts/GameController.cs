@@ -52,7 +52,7 @@ public class GameController : MonoBehaviour
         _startGameUI.gameObject.SetActive(false);
         _gameOverUI.gameObject.SetActive(false);
 
-       
+        SetGameEnabled(true);
 
         _commonPoints = 0;
         _uncommonPoints = 0;
@@ -61,7 +61,6 @@ public class GameController : MonoBehaviour
 
         _timeRemaining = _maxTimeSeconds;
         _hud.UpdateTimerText(_timeRemaining);
-        SetGameEnabled(true);
     }
 
     // ------------------------------------------------------------------------
