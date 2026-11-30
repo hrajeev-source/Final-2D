@@ -19,11 +19,17 @@ public class Player : MonoBehaviour
 
     // ------------------------------------------------------------------------
     // Add a built-in UNITY METHOD that runs EVERY FRAME.
-        private void Start()
+        private void Awake()
     {
         _rb = GetComponent<Rigidbody2D>();
         _animator = GetComponent<Animator>();
         _spriteRenderer = GetComponent<SpriteRenderer>();
+        if (_speed <= 0f)
+        {
+            Debug.LogWarning("Speed was 0, using 5");
+            _speed = 5f;
+        }
+        
     }
 
     private void Update()
@@ -58,8 +64,12 @@ public class Player : MonoBehaviour
         }
 
         
-        _animator.SetBool("isWalking", moveInput != 0);
-        _animator.SetBool("isGrounded", _isGrounded);
+        if (_animator.runtimeAnimatorController != null)
+        {
+            _animator.SetBool("isWalking", moveInput != 0);
+            _animator.SetBool("isGrounded", _isGrounded);
+        }
+
     }
     // ------------------------------------------------------------------------
     private void Kick()
@@ -85,9 +95,37 @@ public class Player : MonoBehaviour
     //      jump again.
     private void OnCollisionEnter2D(Collision2D collision)
     {
-        if (collision.gameObject.CompareTag("Ground"))
+        if (!collision.gameObject.CompareTag("Ground")) return;
+
+    
+    foreach (ContactPoint2D contact in collision.contacts)
+    {
+        if (contact.normal.y > 0.5f)
         {
             _isGrounded = true;
+            return;
+        }
+    }
+    }
+    private void OnCollisionExit2D(Collision2D collision)
+    {
+    if (collision.gameObject.CompareTag("Ground"))
+    {
+        _isGrounded = false;
+    }
+    }
+
+        private void OnCollisionStay2D(Collision2D collision)
+    {
+        if (!collision.gameObject.CompareTag("Ground")) return;
+
+        foreach (ContactPoint2D contact in collision.contacts)
+        {
+            if (contact.normal.y > 0.5f && _rb.linearVelocity.y <= 0.01f)
+            {
+                _isGrounded = true;
+                return;
+            }
         }
     }
 }

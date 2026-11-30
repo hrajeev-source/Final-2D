@@ -28,13 +28,12 @@ public class Kickable : MonoBehaviour
     // ------------------------------------------------------------------------
     public void Kick(Vector3 force)
     {
-        _wasKicked = true;
-
-       
         _rigidbody.AddForce(force, ForceMode2D.Impulse);
 
-        
-        _gameController.Kicked(gameObject, _rarity);
+    if (_wasKicked) return;
+    _wasKicked = true;
+
+    _gameController.Kicked(gameObject, _rarity);
     }
 
     // ------------------------------------------------------------------------
