@@ -3614,7 +3614,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 18
+  m_fontSize: 24.05
   m_fontSizeBase: 20
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -3718,7 +3718,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HUD
   _checklistParent: {fileID: 435332887}
-  _checklistItemPrefab: {fileID: 0}
+  _checklistItemPrefab: {fileID: 4535359235654922899, guid: 645f9ee9d35db43c0b457fc5e97e64a4, type: 3}
+  _timerText: {fileID: 597781526}
 --- !u!1 &629295606
 GameObject:
   m_ObjectHideFlags: 0
@@ -3834,7 +3835,7 @@ MonoBehaviour:
   _kickRight: {fileID: 673843634}
   _gameController: {fileID: 269638587}
   _speed: 5
-  _jump: 14
+  _jump: 20
 --- !u!50 &629295613
 Rigidbody2D:
   serializedVersion: 5
@@ -3850,7 +3851,7 @@ Rigidbody2D:
   m_Mass: 1
   m_LinearDamping: 0
   m_AngularDamping: 0.05
-  m_GravityScale: 5
+  m_GravityScale: 6
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -3872,7 +3873,7 @@ Animator:
   m_GameObject: {fileID: 629295606}
   m_Enabled: 1
   m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 7978e7b6045a04efdbffeef62bcb8d79, type: 2}
   m_CullingMode: 0
   m_UpdateMode: 0
   m_ApplyRootMotion: 0
@@ -3894,7 +3895,7 @@ CapsuleCollider2D:
   m_Enabled: 1
   serializedVersion: 3
   m_Density: 1
-  m_Material: {fileID: 0}
+  m_Material: {fileID: 6200000, guid: 5f0900fde5e6943cfaa2750f5726d9f0, type: 2}
   m_IncludeLayers:
     serializedVersion: 2
     m_Bits: 0
@@ -5138,7 +5139,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 21
+  m_fontSize: 26.05
   m_fontSizeBase: 40
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -5619,7 +5620,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 24.05
+  m_fontSize: 30.9
   m_fontSizeBase: 30
   m_fontWeight: 400
   m_enableAutoSizing: 1
