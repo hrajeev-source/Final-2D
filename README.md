@@ -2,7 +2,7 @@
 ## Devlogs
 ### Milestone 1
 TODO.
-
+A technical problem that I encountered in the code was my cat not moving horizontally across the environment that I designed. My first thought when I saw this happen was something being wrong in the Player code specifically the last part of the code where it has OnCollisionEnter2D class. After experimenting with the part of the code it didn't make it better so I had to move past the Player code. I moved onto the Kick Attack script because, I thought maybe something in the Kick actions was restricting it from moving since the cat can turn left sand right but it cant move on the ground. For the script, I repeatedly focused on the last part where it has the OnTriggerEnter2D class with the similar thought process that I had with the previous script. That was also getting me nowhere so I moved on from the script.
 ### Milestone 2
 TODO.
 
