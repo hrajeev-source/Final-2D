@@ -8,6 +8,10 @@ public class HUD : MonoBehaviour
     [SerializeField] private ChecklistItemUI _checklistItemPrefab;
     // Add member variables for all of the Text you'll need to update.
     [SerializeField] private TMP_Text _timerText;
+    [SerializeField] private TMP_Text _commonText;
+    [SerializeField] private TMP_Text _uncommonText;
+    [SerializeField] private TMP_Text _rareText;
+    
 
     private List<ChecklistItemUI> _checklistItems;
 
@@ -41,6 +45,9 @@ public class HUD : MonoBehaviour
     public void UpdatePointsText (int commonPoints, int uncommonPoints, int rarePoints)
     {
         // Update all of the text.
+        _commonText.text = "Common : " + commonPoints;
+        _uncommonText.text = "Uncommon : " + (uncommonPoints * 2);
+        _rareText.text = "Rare : " + (rarePoints * 3);
     }
 
     // ------------------------------------------------------------------------
