@@ -6051,6 +6051,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _gameController: {fileID: 269638587}
+  _commonText: {fileID: 557553919}
+  _uncommonText: {fileID: 1920789478}
+  _rareText: {fileID: 337563075}
+  _finalScoreText: {fileID: 144208208}
 --- !u!1 &1146459134
 GameObject:
   m_ObjectHideFlags: 0

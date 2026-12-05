@@ -75,10 +75,9 @@ public class GameController : MonoBehaviour
     {
         SetGameEnabled(false);
 
-        int totalPoints = _commonPoints + _uncommonPoints + _rarePoints;
+        int totalPoints = _commonPoints + (_uncommonPoints * 2) + (_rarePoints * 3);
 
-       
-        _gameOverUI.gameObject.SetActive(true);
+        _gameOverUI.Activate(_commonPoints, _uncommonPoints, _rarePoints, totalPoints);
     }
 
     // ------------------------------------------------------------------------

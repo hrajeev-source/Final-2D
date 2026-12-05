@@ -33,7 +33,6 @@ public class Kickable : MonoBehaviour
 
     if (_wasKicked) return;
     _wasKicked = true;
-    Debug.Log(name + " was kicked");
 
     _gameController.Kicked(gameObject, _rarity);
     }
