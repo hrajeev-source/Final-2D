@@ -30,7 +30,16 @@ Suggestion: If the flying isn't intentional, you could raise the Mass or Linear 
 
 ### Milestone 2
 #### Report 1
-TODO.
+
+Hey Alexia! I played your game and there's a couple of glitches. When I was playing, I really liked your nature cabin and your handmade food items I feel like it really added to the gameplay.
+
+Bugs I found:
+
+The burger falls down randomly when the game starts. I'm not sure if that's on purpose.
+
+When I kick the burger and move on, the other furniture glitches out and there's nothing there. This only happens after I kick the burger.
+
+Suggestion: I think your furniture might be glitching out because you might've ordered it wrong on the tile map. If you switch the order making the furniture above the background it might not glitch out during the gameplay.
 
 #### Report 2
 TODO.
