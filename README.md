@@ -44,7 +44,18 @@ When I kick the burger and move on, the other furniture glitches out and there's
 Suggestion: I think your furniture might be glitching out because you might've ordered it wrong on the tile map. If you switch the order making the furniture above the background it might not glitch out during the gameplay.
 
 #### Report 2
-TODO.
+
+Hey Greg! I played your game and I really liked your food sprites. The checklist and everything works, and the explosions and the character's movement work too.
+
+Bugs I found:
+
+There's a lag in the animations, which makes it kind of hard to climb the platforms.
+
+I didn't hear any background music, and I think that's part of the rubric.
+
+I think the timer is supposed to be 30 seconds, but yours is set to 60.
+
+Suggestion: I think the lag might be from the Animator transitions. If Has Exit Time is on, the cat has to finish one animation before the next one can start, so try turning it off. I had a similar problem with my kick animation.
 
 ## Open-Source Assets
 - [Interior sprites](https://rcpstd.itch.io/interior-tileset-asset-pack-16x16)
